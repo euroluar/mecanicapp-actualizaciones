@@ -1,7 +1,7 @@
 {
- "build": 3,
- "version": "0.1.3",
- "url": "https://raw.githubusercontent.com/euroluar/mecanicapp-actualizaciones/main/apk/mecanicapp.apk?b=3",
- "notas": "Primera versión de MecanicApp (Fase 1):\n- Garaje con varios vehículos (código de unidad para flotas) y aviso de duplicados por VIN o matrícula.\n- Registro rápido por categoría: combustible, servicio, repuesto, kilometraje, documentos y más, con montos sugeridos y calculadora.\n- Inicio con gráfico de anillo, costo por km, consumo y avisos de mantenimiento y vencimientos.\n- Historial con búsqueda, filtros por periodo y categoría, correcciones con versiones y anulación sin borrar.\n- Plan de mantenimiento por km, por fecha o ambos (los intervalos los cargás vos).\n- Estadísticas con comparación entre periodos y vehículos; costo de propiedad.\n- Copia de seguridad, exportación a planilla y envío del historial por WhatsApp o correo.\n- Los datos quedan en el teléfono; las cuentas y la sincronización llegan en la próxima versión.",
- "fecha": "2026-12-21T02:29+00:00"
+ "build": 4,
+ "version": "0.1.4",
+ "url": "https://raw.githubusercontent.com/euroluar/mecanicapp-actualizaciones/main/apk/mecanicapp.apk?b=4",
+ "notas": "Novedades:\n- Nueva categoría «Equipamiento obligatorio»: extintor (con vencimiento de la carga), balizas triangulares, chaleco reflectivo, botiquín, rueda de auxilio, gato y llave de ruedas, barra de tiro.\n- En la ficha de cada vehículo, lista del equipamiento con su estado: vigente, por vencer, vencido o sin registrar. Tocás un elemento y lo registrás.\n- Avisos en el inicio cuando el extintor u otro elemento está por vencer o falta registrarlo.\n- Licencia de conducir agregada a los documentos con vencimiento.\n- La fecha de vencimiento ahora se ve sin abrir «Añadir detalles».",
+ "fecha": "2026-12-21T02:49+00:00"
 }

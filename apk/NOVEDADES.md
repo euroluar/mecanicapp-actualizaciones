@@ -1,9 +1,6 @@
-Primera versión de MecanicApp (Fase 1):
-- Garaje con varios vehículos (código de unidad para flotas) y aviso de duplicados por VIN o matrícula.
-- Registro rápido por categoría: combustible, servicio, repuesto, kilometraje, documentos y más, con montos sugeridos y calculadora.
-- Inicio con gráfico de anillo, costo por km, consumo y avisos de mantenimiento y vencimientos.
-- Historial con búsqueda, filtros por periodo y categoría, correcciones con versiones y anulación sin borrar.
-- Plan de mantenimiento por km, por fecha o ambos (los intervalos los cargás vos).
-- Estadísticas con comparación entre periodos y vehículos; costo de propiedad.
-- Copia de seguridad, exportación a planilla y envío del historial por WhatsApp o correo.
-- Los datos quedan en el teléfono; las cuentas y la sincronización llegan en la próxima versión.
+Novedades:
+- Nueva categoría «Equipamiento obligatorio»: extintor (con vencimiento de la carga), balizas triangulares, chaleco reflectivo, botiquín, rueda de auxilio, gato y llave de ruedas, barra de tiro.
+- En la ficha de cada vehículo, lista del equipamiento con su estado: vigente, por vencer, vencido o sin registrar. Tocás un elemento y lo registrás.
+- Avisos en el inicio cuando el extintor u otro elemento está por vencer o falta registrarlo.
+- Licencia de conducir agregada a los documentos con vencimiento.
+- La fecha de vencimiento ahora se ve sin abrir «Añadir detalles».
